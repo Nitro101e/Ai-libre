@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101018">
+  <title>IA Libre 18+</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">✦</span><div><strong>IA Libre</strong><small>Atelier créatif privé</small></div></div>
+    <span class="adult">18+</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">TON ESPACE CRÉATIF</p>
+      <h1>Imagine. Décris. Crée.</h1>
+      <p>Un espace pour discuter avec une IA et préparer tes créations visuelles.</p>
+    </section>
+
+    <nav class="tabs" aria-label="Outils">
+      <button class="tab active" data-panel="chat">Conversation</button>
+      <button class="tab" data-panel="image">Images</button>
+      <button class="tab" data-panel="video">Vidéos</button>
+    </nav>
+
+    <section class="panel active" id="chat">
+      <div class="panel-head"><div><h2>Conversation IA</h2><p>Discute avec ton assistant.</p></div><span class="status">Prêt</span></div>
+      <div id="messages" class="messages"><div class="bubble assistant">Salut! Décris-moi ce que tu aimerais explorer ou créer.</div></div>
+      <form id="chat-form" class="composer">
+        <textarea id="chat-input" rows="2" placeholder="Écris ton message…" required></textarea>
+        <button class="primary" type="submit">Envoyer ↑</button>
+      </form>
+    </section>
+
+    <section class="panel" id="image">
+      <div class="panel-head"><div><h2>Création d’images</h2><p>Prépare une description pour un moteur d’images compatible.</p></div></div>
+      <label for="image-prompt">Décris ton image</label>
+      <textarea id="image-prompt" rows="5" placeholder="Ex. : portrait cinématographique d’un personnage adulte fictif…"></textarea>
+      <button class="primary wide" id="image-btn">Lancer la création</button>
+      <p class="hint" id="image-result">Le moteur d’images doit être connecté côté serveur avant de pouvoir générer.</p>
+    </section>
+
+    <section class="panel" id="video">
+      <div class="panel-head"><div><h2>Création de vidéos</h2><p>Prépare une scène pour un moteur vidéo compatible.</p></div></div>
+      <label for="video-prompt">Décris ta vidéo</label>
+      <textarea id="video-prompt" rows="5" placeholder="Décris les personnages adultes fictifs, le décor, le mouvement et le style…"></textarea>
+      <button class="primary wide" id="video-btn">Lancer la création</button>
+      <p class="hint" id="video-result">Le moteur vidéo doit être connecté côté serveur avant de pouvoir générer.</p>
+    </section>
+
+    <footer>Utilise uniquement des personnages fictifs adultes ou des personnes ayant donné leur consentement. Les fournisseurs peuvent appliquer leurs propres règles.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
